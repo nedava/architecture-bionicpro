@@ -7,7 +7,7 @@ from fastapi.security import HTTPBearer, HTTPAuthorizationCredentials
 from jose.exceptions import JWKError
 from jose import jwk, JWTError
 
-from Task2.api_app.config import KEYCLOAK_JWKS_URL
+from config import KEYCLOAK_JWKS_URL
 
 
 security = HTTPBearer()

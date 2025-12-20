@@ -136,6 +136,7 @@ with DAG(
     default_args=default_args,
     schedule_interval=timedelta(days=1),
     catchup=False,
+    is_paused_upon_creation=False,
 ) as dag:
 
     get_users = PythonOperator(
