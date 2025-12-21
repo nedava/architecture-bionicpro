@@ -1,0 +1,7 @@
+fastapi==0.110.2
+uvicorn[standard]==0.29.0
+clickhouse-connect==0.10.0
+pyjwt==2.10.1
+cryptography
+python-jose
+httpx

@@ -11,13 +11,20 @@ const keycloakConfig: KeycloakConfig = {
 
 const keycloak = new Keycloak(keycloakConfig);
 
+const initOptions = {
+  pkceMethod: 'S256' as const,
+};
+
 const App: React.FC = () => {
   return (
-    <ReactKeycloakProvider authClient={keycloak}>
-      <div className="App">
-        <ReportPage />
-      </div>
-    </ReactKeycloakProvider>
+      <ReactKeycloakProvider
+          authClient={keycloak}
+          initOptions={initOptions}
+      >
+        <div className="App">
+          <ReportPage/>
+        </div>
+      </ReactKeycloakProvider>
   );
 };
 
