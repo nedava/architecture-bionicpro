@@ -118,7 +118,7 @@
         "webOrigins": ["http://localhost:3000"],
         "directAccessGrantsEnabled": true,
         "attributes": {
-          "pkce.code.challenge.method": "s256"
+          "pkce.code.challenge.method": "S256"
         }
       },
       {
